@@ -1,6 +1,6 @@
 ## Vineet Burugu
 
-CS & Data Science at UT Austin ('28). I build full-stack products end to end.
+Data Science at UT Austin ('28). I build full-stack products end to end.
 
 **Experience**
 - **Molex** · SWE Intern, Summer '26: built a cost dashboard that surfaced untracked costs across manufacturing sites

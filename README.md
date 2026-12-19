@@ -7,7 +7,7 @@ CS & Data Science at UT Austin ('28). I build full-stack products end to end.
 - **AriesView** · SWE Intern, Fall '25: shipped AI document search (keyword + semantic) for a real-estate platform
 
 **Projects**
-- [**First Hour**](https://github.com/vineet640/sepsis-copilot): sepsis care dashboard with risk scoring and separate doctor/family views
+- [**First Hour**](https://github.com/vineet640/FirstHour): sepsis care dashboard with risk scoring and separate doctor/family views
 - **Phizzy**: pediatric physical therapy app for iOS and Android
 - **Austin Energy**: energy forecasting and anomaly detection for city buildings
 

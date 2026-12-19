@@ -8,7 +8,7 @@ CS & Data Science at UT Austin ('28). I build full-stack products end to end.
 
 **Projects**
 - [**First Hour**](https://github.com/vineet640/FirstHour): sepsis care dashboard with risk scoring and separate doctor/family views
-- **Phizzy**: pediatric physical therapy app for iOS and Android
+- [**Phizzy**](https://github.com/theorryhuang/Phizzy): pediatric physical therapy app for iOS and Android
 - **Austin Energy**: energy forecasting and anomaly detection for city buildings
 
 **Stack:** TypeScript · Python · React · Node.js · FastAPI · PostgreSQL · MongoDB · Docker · AWS

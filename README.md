@@ -2,8 +2,6 @@
 
 CS & Data Science at UT Austin ('28). I build full-stack products end to end.
 
-**Looking for Summer 2027 software engineering internships.**
-
 **Experience**
 - **Molex** · SWE Intern, Summer '26: built a cost dashboard for 8 manufacturing sites that surfaced $1M+ in untracked costs
 - **AriesView** · SWE Intern, Fall '25: shipped AI document search (keyword + semantic) across 10,000+ files for 25+ clients

@@ -11,6 +11,4 @@ Data Science at UT Austin ('28). I build full-stack products end to end.
 - [**Phizzy**](https://github.com/theorryhuang/Phizzy): pediatric physical therapy app for iOS and Android
 - **Austin Energy**: energy forecasting and anomaly detection for city buildings
 
-**Stack:** TypeScript · Python · React · Node.js · FastAPI · PostgreSQL · MongoDB · Docker · AWS
-
 [Portfolio](https://vineet640.github.io) · [LinkedIn](https://linkedin.com/in/vineetburugu) · [Email](mailto:vineetburugu@utexas.edu)

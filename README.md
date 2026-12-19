@@ -3,13 +3,13 @@
 CS & Data Science at UT Austin ('28). I build full-stack products end to end.
 
 **Experience**
-- **Molex** · SWE Intern, Summer '26: built a cost dashboard for 8 manufacturing sites that surfaced $1M+ in untracked costs
-- **AriesView** · SWE Intern, Fall '25: shipped AI document search (keyword + semantic) across 10,000+ files for 25+ clients
+- **Molex** · SWE Intern, Summer '26: built a cost dashboard that surfaced untracked costs across manufacturing sites
+- **AriesView** · SWE Intern, Fall '25: shipped AI document search (keyword + semantic) for a real-estate platform
 
 **Projects**
 - [**First Hour**](https://github.com/vineet640/sepsis-copilot): sepsis care dashboard with risk scoring and separate doctor/family views
 - **Phizzy**: pediatric physical therapy app for iOS and Android, Best Overall Pitch at Texas Convergent
-- **Austin Energy**: energy forecasting and anomaly detection for 200+ city buildings
+- **Austin Energy**: energy forecasting and anomaly detection for city buildings
 
 **Stack:** TypeScript · Python · React · Node.js · FastAPI · PostgreSQL · MongoDB · Docker · AWS
 
